@@ -1,6 +1,6 @@
-* @zarf-dev/maintainers @zarf-dev/reviewers
+* @defencebay/standards-stewards
 
-/CODEOWNERS @zarf-dev/tsc
-/cosign.pub @zarf-dev/tsc
-/LICENSE @zarf-dev/tsc
-/CHARTER.pdf @zarf-dev/tsc
+/CODEOWNERS @defencebay/standards-stewards
+/cosign.pub @defencebay/standards-stewards
+/LICENSE @defencebay/standards-stewards
+/CHARTER.pdf @defencebay/standards-stewards
